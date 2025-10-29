@@ -20,11 +20,11 @@ jobs:
         uses: actions/checkout@v4
 
       # Step 2. Setup Java
-      - name: Set up JDK 17
+      - name: Set up JDK 21
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'    # Eclipse Temurin distribution
-          java-version: '17'
+          java-version: '21'
           cache: 'maven'             # cache dependencies for faster builds
 
       # Step 3. Build & Test with Maven
